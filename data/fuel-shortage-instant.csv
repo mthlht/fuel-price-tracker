@@ -2474,9 +2474,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 35520002;LA BROSSE;LA CHAPELLE-DES-FOUGERETZ;48.171;-1.72;R;SP95;2;2010-02-01 07:00:00;;
 35520002;LA BROSSE;LA CHAPELLE-DES-FOUGERETZ;48.171;-1.72;R;E85;3;2010-02-01 17:04:00;;
 35520002;LA BROSSE;LA CHAPELLE-DES-FOUGERETZ;48.171;-1.72;R;GPLc;4;2010-02-01 17:04:00;;
-66160004;9 Carrer d'en cavailles;Le Boulou;42.533;2.839;R;SP95;2;2021-03-27 08:00:57;;definitive
-66160004;9 Carrer d'en cavailles;Le Boulou;42.533;2.839;R;E85;3;2021-03-27 08:00:58;;definitive
-66160004;9 Carrer d'en cavailles;Le Boulou;42.533;2.839;R;GPLc;4;2021-03-27 08:00:58;;definitive
 78290003;46 RUE DES PONTS;Croissy-sur-Seine;48.875;2.14;R;SP95;2;2023-03-29 14:33:33;;definitive
 78290003;46 RUE DES PONTS;Croissy-sur-Seine;48.875;2.14;R;GPLc;4;2024-06-26 20:46:44;;definitive
 78290003;46 RUE DES PONTS;Croissy-sur-Seine;48.875;2.14;R;SP98;6;2026-12-16 16:21:27;;temporaire
@@ -2496,6 +2493,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 44470007;6 rue joseph cugnot;Carquefou;47.296;-1.484;R;E10;5;2026-05-18 10:00:24;;definitive
 44470007;6 rue joseph cugnot;Carquefou;47.296;-1.484;R;SP98;6;2026-05-18 10:00:24;;definitive
 44470007;6 rue joseph cugnot;Carquefou;47.296;-1.484;R;SP95;2;2026-09-25 18:53:01;;temporaire
+66160004;9 Carrer d'en cavailles;Le Boulou;42.533;2.839;R;SP95;2;2021-03-27 08:00:57;;definitive
+66160004;9 Carrer d'en cavailles;Le Boulou;42.533;2.839;R;E85;3;2021-03-27 08:00:58;;definitive
+66160004;9 Carrer d'en cavailles;Le Boulou;42.533;2.839;R;GPLc;4;2021-03-27 08:00:58;;definitive
 71380003;5 rue du curtil canot;Saint-Marcel;46.77761;4.89729;R;GPLc;4;2023-04-12 18:28:29;;definitive
 71380003;5 rue du curtil canot;Saint-Marcel;46.77761;4.89729;R;SP95;2;2026-09-22 11:52:39;;definitive
 13112003;Chemin des Matelots;LA DESTROUSSE;43.39;5.596;R;E85;3;2017-12-12 11:46:22;;definitive
@@ -2932,9 +2932,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 78200012;48 BD ROGER SALENGRO;Mantes-la-Ville;48.983;1.698;R;SP95;2;2021-12-29 17:06:08;;definitive
 78200012;48 BD ROGER SALENGRO;Mantes-la-Ville;48.983;1.698;R;GPLc;4;2026-10-21 13:14:39;;temporaire
 31800010;LIEU DIT PABANT;Estancarbon;43.112314835114006;0.76846112153714;R;SP95;2;2024-12-20 12:15:26;;definitive
-66250001;Route du Barcarès;Saint-Laurent-de-la-Salanque;42.773;3.011;R;SP95;2;2018-05-18 10:02:26;;definitive
-66250001;Route du Barcarès;Saint-Laurent-de-la-Salanque;42.773;3.011;R;E85;3;2018-05-18 10:02:26;;definitive
-66250001;Route du Barcarès;Saint-Laurent-de-la-Salanque;42.773;3.011;R;GPLc;4;2018-05-18 10:02:26;;definitive
 69120012;55 AV GARIBALDI;Vaulx-en-Velin;45.767825073806;4.9354367858569;R;E85;3;2023-09-22 15:55:07;;definitive
 69120012;55 AV GARIBALDI;Vaulx-en-Velin;45.767825073806;4.9354367858569;R;GPLc;4;2023-09-22 15:55:07;;definitive
 69120012;55 AV GARIBALDI;Vaulx-en-Velin;45.767825073806;4.9354367858569;R;SP95;2;2023-12-01 09:47:37;;definitive
@@ -2943,6 +2940,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 84500003;Route de Suze la Rousse;BOLLèNE;44.280839173;4.8021741693;R;SP98;6;2022-10-03 14:29:18;;definitive
 84500003;Route de Suze la Rousse;BOLLèNE;44.280839173;4.8021741693;R;E10;5;2022-12-01 09:01:46;;definitive
 80200007;AVENUE DE L EUROPE;PERONNE;49.939;2.926;R;SP95;2;2022-12-27 08:09:21;;temporaire
+66250001;Route du Barcarès;Saint-Laurent-de-la-Salanque;42.773;3.011;R;SP95;2;2018-05-18 10:02:26;;definitive
+66250001;Route du Barcarès;Saint-Laurent-de-la-Salanque;42.773;3.011;R;E85;3;2018-05-18 10:02:26;;definitive
+66250001;Route du Barcarès;Saint-Laurent-de-la-Salanque;42.773;3.011;R;GPLc;4;2018-05-18 10:02:26;;definitive
 45290003;AUTOROUTE A77 AIRE DU JARDIN DES ARBRES;Varennes-Changy;47.852;2.684;A;SP95;2;2018-01-22 10:24:05;;temporaire
 45290003;AUTOROUTE A77 AIRE DU JARDIN DES ARBRES;Varennes-Changy;47.852;2.684;A;E85;3;2024-09-30 15:28:31;;temporaire
 4700006;AVENUE FLOURENS AILLAUD;Oraison;43.91233;5.9157;R;SP95;2;2023-07-12 09:28:17;;definitive
@@ -6561,6 +6561,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 17530003;17 avenue de la presqu'ile;ARVERT;45.74222;-1.12177;R;E10;5;2023-02-28 09:15:40;;definitive
 17530003;17 avenue de la presqu'ile;ARVERT;45.74222;-1.12177;R;E85;3;2017-09-27 09:52:45;;definitive
 17530003;17 avenue de la presqu'ile;ARVERT;45.74222;-1.12177;R;GPLc;4;2017-09-27 09:52:45;;definitive
+66310003;47A avenue du docteur toreilles;ESTAGEL;42.774716179438;2.6953848534575;R;SP95;2;2026-07-15 08:37:33;;definitive
+66310003;47A avenue du docteur toreilles;ESTAGEL;42.774716179438;2.6953848534575;R;E85;3;2026-07-15 08:37:33;;definitive
+66310003;47A avenue du docteur toreilles;ESTAGEL;42.774716179438;2.6953848534575;R;GPLc;4;2026-07-15 08:37:33;;definitive
 74550001;81 Route de Thonon;PERRIGNIER;46.304;6.437;R;E10;5;2022-11-25 13:57:27;;definitive
 74550001;81 Route de Thonon;PERRIGNIER;46.304;6.437;R;E85;3;2022-09-30 07:49:35;;definitive
 74550001;81 Route de Thonon;PERRIGNIER;46.304;6.437;R;GPLc;4;2022-09-30 07:49:35;;definitive
@@ -6571,9 +6574,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 4800001;46 Avenue des Alpes;Gréoux-les-Bains;43.756;5.887;R;SP95;2;2017-09-01 18:53:44;;definitive
 4800001;46 Avenue des Alpes;Gréoux-les-Bains;43.756;5.887;R;E85;3;2017-09-01 18:53:44;;definitive
 4800001;46 Avenue des Alpes;Gréoux-les-Bains;43.756;5.887;R;GPLc;4;2017-09-01 18:53:44;;definitive
-66310003;47A avenue du docteur toreilles;ESTAGEL;42.774716179438;2.6953848534575;R;SP95;2;2026-07-15 08:37:33;;definitive
-66310003;47A avenue du docteur toreilles;ESTAGEL;42.774716179438;2.6953848534575;R;E85;3;2026-07-15 08:37:33;;definitive
-66310003;47A avenue du docteur toreilles;ESTAGEL;42.774716179438;2.6953848534575;R;GPLc;4;2026-07-15 08:37:33;;definitive
 33240011;4 RUE NATIONALE;Saint-André-de-Cubzac;44.989;-0.449;R;GPLc;4;2022-09-30 13:53:23;;definitive
 33240011;4 RUE NATIONALE;Saint-André-de-Cubzac;44.989;-0.449;R;SP95;2;2022-10-19 10:54:05;;definitive
 77120004;RN 34;Mouroux;48.81787;3.05307;R;E85;3;2017-11-10 08:42:07;;temporaire
@@ -12589,6 +12589,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 50160004;ZI le Saussey;Guilberville;48.984136;-0.9462969;R;SP98;6;2025-01-03 09:33:54;;definitive
 69005005;165 RUE JOLIOT CURIE;LYON 5EME;45.754;4.777;R;GPLc;4;2021-01-10 22:43:38;;definitive
 69005005;165 RUE JOLIOT CURIE;LYON 5EME;45.754;4.777;R;E10;5;2021-01-10 22:43:38;;definitive
+60200011;Avenue de l' Europe;Compiègne;49.38626;2.7848;R;SP95;2;2019-12-24 11:43:59;;definitive
+60200011;Avenue de l' Europe;Compiègne;49.38626;2.7848;R;E85;3;2020-01-31 18:29:01;;definitive
+60200011;Avenue de l' Europe;Compiègne;49.38626;2.7848;R;GPLc;4;2023-11-14 15:22:55;;temporaire
 84120001;Boulevard Jean Guigues (=des Jardins);PERTUIS;43.695;5.493;R;GPLc;4;2024-07-13 12:04:04;;definitive
 58800002;5 Pl. du Champ de Foire;Corbigny;47.255153292817;3.6841538044451996;R;E10;5;2023-09-14 08:00:14;;definitive
 30240002;CHEMIN DE TERRE NEUVE;Le Grau-du-Roi;43.528453057941;4.1511370228232005;R;SP95;2;2017-11-07 19:08:42;;definitive
@@ -12597,9 +12600,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 93420007;BD ROBERT BALLANGER D115;VILLEPINTE;48.953965389285;2.533686306402;R;E85;3;2019-01-15 15:24:30;;definitive
 93420007;BD ROBERT BALLANGER D115;VILLEPINTE;48.953965389285;2.533686306402;R;SP95;2;2026-05-02 10:47:23;;definitive
 93420007;BD ROBERT BALLANGER D115;VILLEPINTE;48.953965389285;2.533686306402;R;GPLc;4;2026-12-16 07:14:06;;temporaire
-60200011;Avenue de l' Europe;Compiègne;49.38626;2.7848;R;SP95;2;2019-12-24 11:43:59;;definitive
-60200011;Avenue de l' Europe;Compiègne;49.38626;2.7848;R;E85;3;2020-01-31 18:29:01;;definitive
-60200011;Avenue de l' Europe;Compiègne;49.38626;2.7848;R;GPLc;4;2023-11-14 15:22:55;;temporaire
 86100010;Sortie A10 Nord - ZI Nord - Espace d Argenson;CHATELLERAULT;46.84;0.547;R;SP95;2;2023-10-02 17:25:14;;definitive
 86100010;Sortie A10 Nord - ZI Nord - Espace d Argenson;CHATELLERAULT;46.84;0.547;R;GPLc;4;2023-10-02 17:34:58;;definitive
 35000019;21 avenue CHARLES TILLON;RENNES;48.125;-1.701;R;SP95;2;2022-11-08 14:32:50;;definitive
@@ -17995,13 +17995,13 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 12150007;37 AVENUE DE PARIS;Sévérac d'Aveyron;44.329;3.069;R;E85;3;2022-05-19 11:34:35;;definitive
 12150007;37 AVENUE DE PARIS;Sévérac d'Aveyron;44.329;3.069;R;GPLc;4;2022-05-19 11:34:35;;definitive
 12150007;37 AVENUE DE PARIS;Sévérac d'Aveyron;44.329;3.069;R;E10;5;2022-06-01 17:38:36;;definitive
-66000021;AVENUE ANDRE TOURNE;PERPIGNAN;42.667;2.895;R;SP95;2;2022-03-08 11:24:20;;definitive
-66000021;AVENUE ANDRE TOURNE;PERPIGNAN;42.667;2.895;R;E85;3;2022-03-08 11:24:20;;definitive
-66000021;AVENUE ANDRE TOURNE;PERPIGNAN;42.667;2.895;R;GPLc;4;2022-03-08 11:24:20;;definitive
 4200003;route de Sisteron;PEIPIN;44.14295;5.95926;R;GPLc;4;2018-03-19 16:53:09;;definitive
 4200003;route de Sisteron;PEIPIN;44.14295;5.95926;R;SP95;2;2026-04-18 08:47:59;;definitive
 31410004;ROUTE DE MAUZAC;LAVERNOSE-LACASSE;43.392;1.267;R;SP95;2;2017-09-01 11:52:01;;definitive
 31410004;ROUTE DE MAUZAC;LAVERNOSE-LACASSE;43.392;1.267;R;GPLc;4;2017-09-01 11:52:01;;definitive
+66000021;AVENUE ANDRE TOURNE;PERPIGNAN;42.667;2.895;R;SP95;2;2022-03-08 11:24:20;;definitive
+66000021;AVENUE ANDRE TOURNE;PERPIGNAN;42.667;2.895;R;E85;3;2022-03-08 11:24:20;;definitive
+66000021;AVENUE ANDRE TOURNE;PERPIGNAN;42.667;2.895;R;GPLc;4;2022-03-08 11:24:20;;definitive
 24150001;Route de Mauzac;LALINDE;44.837;0.746;R;GPLc;4;2018-01-02 12:35:18;;definitive
 24150001;Route de Mauzac;LALINDE;44.837;0.746;R;SP95;2;2019-03-25 09:40:13;;definitive
 86130012;Route de Champ de Gain;Saint Georges lès Baillargeaux;46.668;0.406;R;E85;3;2026-10-05 09:11:37;;definitive
