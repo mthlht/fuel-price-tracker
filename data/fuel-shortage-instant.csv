@@ -578,11 +578,11 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 19200007;8 AVENUE PIERRE SEMARD;Ussel;45.556389740201;2.3152420027136;R;E85;3;2020-03-06 10:35:27;;definitive
 19200007;8 AVENUE PIERRE SEMARD;Ussel;45.556389740201;2.3152420027136;R;GPLc;4;2020-03-06 10:35:27;;definitive
 19200007;8 AVENUE PIERRE SEMARD;Ussel;45.556389740201;2.3152420027136;R;SP95;2;2021-01-29 17:51:43;;definitive
+5000019;28, Boulevard d'Orient;Gap;44.57;6.105;R;E85;3;2025-04-18 10:20:49;;definitive
+5000019;28, Boulevard d'Orient;Gap;44.57;6.105;R;SP95;2;2025-04-19 13:48:03;;definitive
 25500007;4 rue du Clos Jeune;Morteau;47.057508463211;6.6110181743167;R;SP95;2;2024-06-08 07:40:53;;definitive
 25500007;4 rue du Clos Jeune;Morteau;47.057508463211;6.6110181743167;R;E85;3;2024-06-08 07:40:53;;definitive
 25500007;4 rue du Clos Jeune;Morteau;47.057508463211;6.6110181743167;R;GPLc;4;2024-06-08 07:40:53;;definitive
-5000019;28, Boulevard d'Orient;Gap;44.57;6.105;R;E85;3;2025-04-18 10:20:49;;definitive
-5000019;28, Boulevard d'Orient;Gap;44.57;6.105;R;SP95;2;2025-04-19 13:48:03;;definitive
 31350004;avenue Charles Suran;Boulogne-sur-Gesse;43.285502903295004;0.65090652068242;R;SP95;2;2023-11-03 08:55:53;;definitive
 31350004;avenue Charles Suran;Boulogne-sur-Gesse;43.285502903295004;0.65090652068242;R;GPLc;4;2023-11-03 08:55:53;;definitive
 31350004;avenue Charles Suran;Boulogne-sur-Gesse;43.285502903295004;0.65090652068242;R;SP98;6;2023-11-03 08:55:53;;definitive
@@ -9501,6 +9501,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 72100012;146 AVENUE DU DR JEAN MAC;LE MANS;47.98;0.221;R;SP95;2;2026-08-03 20:33:21;;definitive
 72100012;146 AVENUE DU DR JEAN MAC;LE MANS;47.98;0.221;R;GPLc;4;2026-12-14 19:06:48;;temporaire
 72100012;146 AVENUE DU DR JEAN MAC;LE MANS;47.98;0.221;R;E10;5;2026-12-18 20:41:50;;temporaire
+74570011;A410, Aire des, Chem. des Crêts Blancs,;Groisy;45.998591793997996;6.1661544958;A;E85;3;2023-06-28 18:10:28;;definitive
+74570011;A410, Aire des, Chem. des Crêts Blancs,;Groisy;45.998591793997996;6.1661544958;A;GPLc;4;2023-06-28 18:10:28;;definitive
+74570011;A410, Aire des, Chem. des Crêts Blancs,;Groisy;45.998591793997996;6.1661544958;A;SP95;2;2024-05-31 15:08:31;;definitive
 67100007;10 Rue du Landsberg;STRASBOURG;48.571;7.764;R;SP95;2;2018-08-01 15:02:11;;definitive
 36150001;Route de Chateauroux;VATAN;47.06499;1.8035;R;E85;3;2017-10-16 12:11:08;;definitive
 36150001;Route de Chateauroux;VATAN;47.06499;1.8035;R;GPLc;4;2017-10-16 12:11:08;;definitive
@@ -9520,9 +9523,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 47220002;Lieu-dit La Garenne;Fals;44.11451;0.70472000000001;R;GPLc;4;2017-09-23 10:15:21;;definitive
 47220002;Lieu-dit La Garenne;Fals;44.11451;0.70472000000001;R;SP98;6;2022-10-13 11:20:08;;definitive
 47220002;Lieu-dit La Garenne;Fals;44.11451;0.70472000000001;R;SP95;2;2023-10-10 10:45:53;;definitive
-74570011;A410, Aire des, Chem. des Crêts Blancs,;Groisy;45.998591793997996;6.1661544958;A;E85;3;2023-06-28 18:10:28;;definitive
-74570011;A410, Aire des, Chem. des Crêts Blancs,;Groisy;45.998591793997996;6.1661544958;A;GPLc;4;2023-06-28 18:10:28;;definitive
-74570011;A410, Aire des, Chem. des Crêts Blancs,;Groisy;45.998591793997996;6.1661544958;A;SP95;2;2024-05-31 15:08:31;;definitive
 1700003;RN 83;Miribel;45.871;4.912;R;SP95;2;2010-09-22 17:15:00;;
 21000025;170 ROUTE DE LANGRES;DIJON;47.363;5.047;R;GPLc;4;2026-12-07 06:35:28;;temporaire
 53000010;BLD DES TRAPPISTINES;LAVAL;48.05963;-0.77497;R;SP95;2;2022-03-14 11:08:14;;definitive
@@ -17572,6 +17572,8 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 68110006;77 AVENUE DE FRIBOURG;ILLZACH;47.768;7.387;R;E85;3;2026-12-18 16:46:20;;temporaire
 68110006;77 AVENUE DE FRIBOURG;ILLZACH;47.768;7.387;R;E10;5;2026-12-18 16:46:20;;temporaire
 68110006;77 AVENUE DE FRIBOURG;ILLZACH;47.768;7.387;R;SP98;6;2026-12-18 16:46:20;;temporaire
+71260005;827 RD 906;Fleurville;46.445;4.885;R;SP95;2;2017-09-04 09:27:13;;definitive
+71260005;827 RD 906;Fleurville;46.445;4.885;R;GPLc;4;2017-09-04 09:27:13;;definitive
 87270005;187 Avenue de Limoges;COUZEIX;45.879;1.238;R;SP95;2;2024-05-21 15:52:18;;definitive
 87270005;187 Avenue de Limoges;COUZEIX;45.879;1.238;R;GPLc;4;2024-05-21 15:52:19;;definitive
 87270005;187 Avenue de Limoges;COUZEIX;45.879;1.238;R;E85;3;2026-03-05 08:27:17;;temporaire
@@ -17595,8 +17597,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 93160009;104/106 AV MEDERIC;Noisy-le-Grand;48.829;2.569;R;SP95;2;2020-11-10 14:12:05;;definitive
 80230002;Rue Cavée Lévesque;Saint-Valery-sur-Somme;50.174;1.638;R;GPLc;4;2022-09-03 09:03:15;;definitive
 80230002;Rue Cavée Lévesque;Saint-Valery-sur-Somme;50.174;1.638;R;SP95;2;2025-06-14 08:02:38;;definitive
-71260005;827 RD 906;Fleurville;46.445;4.885;R;SP95;2;2017-09-04 09:27:13;;definitive
-71260005;827 RD 906;Fleurville;46.445;4.885;R;GPLc;4;2017-09-04 09:27:13;;definitive
 62131001;D 937 ZAC DU BEAUPRE;VERQUIN;50.502;2.652;R;SP95;2;2020-06-16 14:21:46;;definitive
 62131001;D 937 ZAC DU BEAUPRE;VERQUIN;50.502;2.652;R;GPLc;4;2020-06-16 14:21:46;;definitive
 10260001;25 Faubourg de Champagne;FOUCHERES;48.15;4.262;R;E85;3;2017-10-05 09:03:11;;definitive
@@ -22313,6 +22313,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 41400001;rue de Chenonceaux;Chissay-en-Touraine;47.342;1.163;R;GPLc;4;2025-07-26 08:29:56;;temporaire
 13100013;ZI LES MILLES R. CL. LEDOUX;Aix-en-Provence;43.484;5.383;R;SP95;2;2018-11-23 07:48:44;;definitive
 13100013;ZI LES MILLES R. CL. LEDOUX;Aix-en-Provence;43.484;5.383;R;GPLc;4;2026-12-07 11:22:26;;temporaire
+74570012;aire de groisy;Groisy;46.0;6.168;A;SP95;2;2023-06-28 18:22:16;;definitive
+74570012;aire de groisy;Groisy;46.0;6.168;A;E85;3;2023-06-28 18:22:16;;definitive
+74570012;aire de groisy;Groisy;46.0;6.168;A;GPLc;4;2023-06-28 18:22:16;;definitive
 44119008;Route des Estuaires;Treillieres;47.33780346813;-1.6548672204172;R;SP95;2;2025-11-18 20:10:39;;definitive
 71210011;41 rue des Abattoirs;LE CREUSOT;46.787307404627;4.4404684847946;R;SP95;2;2026-03-19 17:02:25;;definitive
 17400008;Zac de la Grenoblerie, 6 Rue Roger Menaud;SAINT JEAN D'ANGELY;45.948327878707;-0.49988837365251;R;E85;3;2026-01-08 09:26:40;;definitive
@@ -22322,9 +22325,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 25160001;9 rue de Lausanne;Labergement-Sainte-Marie;46.782737000000004;6.283436999999999;R;GPLc;4;2026-03-25 10:49:32;;definitive
 25160001;9 rue de Lausanne;Labergement-Sainte-Marie;46.782737000000004;6.283436999999999;R;E10;5;2026-03-25 10:49:32;;definitive
 25160001;9 rue de Lausanne;Labergement-Sainte-Marie;46.782737000000004;6.283436999999999;R;SP98;6;2026-03-25 10:49:32;;definitive
-74570012;aire de groisy;Groisy;46.0;6.168;A;SP95;2;2023-06-28 18:22:16;;definitive
-74570012;aire de groisy;Groisy;46.0;6.168;A;E85;3;2023-06-28 18:22:16;;definitive
-74570012;aire de groisy;Groisy;46.0;6.168;A;GPLc;4;2023-06-28 18:22:16;;definitive
 33500005;11 Rue Pierre Benoit;LIBOURNE;44.90603;-0.23355;R;E85;3;2017-08-31 17:55:09;;definitive
 33500005;11 Rue Pierre Benoit;LIBOURNE;44.90603;-0.23355;R;GPLc;4;2017-08-31 17:55:09;;definitive
 33500005;11 Rue Pierre Benoit;LIBOURNE;44.90603;-0.23355;R;SP95;2;2022-09-13 09:33:03;;definitive
