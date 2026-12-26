@@ -3213,6 +3213,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 20190002;D 83;Santa-Maria-Siché;41.878;8.987;R;SP98;6;2026-04-11 14:59:30;;definitive
 34500026;43 AVENUE RHIN ET DANUBE;BEZIERS;43.354260237735;3.2291535224152;R;SP95;2;2025-10-08 11:01:52;;definitive
 34500026;43 AVENUE RHIN ET DANUBE;BEZIERS;43.354260237735;3.2291535224152;R;GPLc;4;2026-12-07 08:58:18;;temporaire
+65460003;21 route Départementale 935;BAZET;43.288;0.069;R;SP95;2;2026-05-07 18:53:02;;definitive
+65460003;21 route Départementale 935;BAZET;43.288;0.069;R;E85;3;2026-05-07 18:53:02;;definitive
+65460003;21 route Départementale 935;BAZET;43.288;0.069;R;GPLc;4;2026-05-07 18:53:02;;definitive
 58500003;Avenue Saint-Exupéry;CLAMECY;47.473772788699996;3.51936547151;R;GPLc;4;2018-07-26 14:51:39;;definitive
 30310001;Route de Codognan;VERGEZE;43.737293;4.217911;R;GPLc;4;2019-05-04 08:44:36;;definitive
 12000010;10 bis Avenue de la Gineste;Rodez;44.362;2.572;R;GPLc;4;2018-11-02 08:24:07;;definitive
@@ -3231,9 +3234,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 56110001;Route de Quimper;Gourin;48.14145;-3.61998;R;E10;5;2017-09-25 15:22:30;;definitive
 43600002; Lotissement la Chaud;SAINTE-SIGOLèNE;45.24847;4.23862;R;GPLc;4;2017-09-21 08:12:55;;definitive
 43600002; Lotissement la Chaud;SAINTE-SIGOLèNE;45.24847;4.23862;R;SP95;2;2022-12-19 09:27:28;;definitive
-65460003;21 route Départementale 935;BAZET;43.288;0.069;R;SP95;2;2026-05-07 18:53:02;;definitive
-65460003;21 route Départementale 935;BAZET;43.288;0.069;R;E85;3;2026-05-07 18:53:02;;definitive
-65460003;21 route Départementale 935;BAZET;43.288;0.069;R;GPLc;4;2026-05-07 18:53:02;;definitive
 76290003;68 AVENUE DU PRESIDENT WILSON;Montivilliers;49.539957570000006;0.17773185000000002;R;GPLc;4;2018-01-04 15:52:28;;definitive
 76290003;68 AVENUE DU PRESIDENT WILSON;Montivilliers;49.539957570000006;0.17773185000000002;R;SP98;6;2018-01-04 15:52:28;;definitive
 76290003;68 AVENUE DU PRESIDENT WILSON;Montivilliers;49.539957570000006;0.17773185000000002;R;SP95;2;2024-07-04 07:16:09;;definitive
@@ -5081,9 +5081,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 80120001;rue des pommiers;QUEND;50.33097;1.58914;R;SP98;6;2025-02-20 13:16:21;;definitive
 81200003;2 Allée des Auques;Aussillon;43.5;2.369;R;GPLc;4;2017-12-20 10:01:33;;definitive
 81200003;2 Allée des Auques;Aussillon;43.5;2.369;R;SP95;2;2019-11-29 08:00:32;;definitive
-42470006;100 route de lyon;SAINT SYMPHORIEN DE LAY;45.946;4.22;R;SP95;2;2018-11-06 08:12:34;;definitive
-42470006;100 route de lyon;SAINT SYMPHORIEN DE LAY;45.946;4.22;R;E85;3;2018-11-06 08:12:35;;definitive
-42470006;100 route de lyon;SAINT SYMPHORIEN DE LAY;45.946;4.22;R;GPLc;4;2018-11-06 08:12:35;;definitive
 53200003;11 Avenue René Cassin;Azé;47.836;-0.689;R;E10;5;2023-05-03 08:44:35;;definitive
 53200003;11 Avenue René Cassin;Azé;47.836;-0.689;R;E85;3;2023-04-17 11:36:58;;definitive
 53200003;11 Avenue René Cassin;Azé;47.836;-0.689;R;SP98;6;2023-04-17 11:36:59;;definitive
@@ -5091,6 +5088,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 86400001;Rue de la Pierre du Theil;CIVRAY;46.14157;0.30294;R;GPLc;4;2017-09-19 16:17:52;;definitive
 86400001;Rue de la Pierre du Theil;CIVRAY;46.14157;0.30294;R;SP95;2;2021-04-29 08:52:28;;definitive
 7200006;Quartier Les ChampsSaint Etienne Fontbellon;SAINT-ÉTIENNE-DE-FONTBELLON;44.6;4.384;R;E85;3;2021-05-11 09:42:26;;definitive
+42470006;100 route de lyon;SAINT SYMPHORIEN DE LAY;45.946;4.22;R;SP95;2;2018-11-06 08:12:34;;definitive
+42470006;100 route de lyon;SAINT SYMPHORIEN DE LAY;45.946;4.22;R;E85;3;2018-11-06 08:12:35;;definitive
+42470006;100 route de lyon;SAINT SYMPHORIEN DE LAY;45.946;4.22;R;GPLc;4;2018-11-06 08:12:35;;definitive
 79180006;245 BOULEVARD DES TILLEULS;CHAURAY;46.35283;-0.38633;R;E85;3;2025-12-04 09:28:51;;definitive
 79180006;245 BOULEVARD DES TILLEULS;CHAURAY;46.35283;-0.38633;R;GPLc;4;2025-12-04 09:28:51;;definitive
 79180006;245 BOULEVARD DES TILLEULS;CHAURAY;46.35283;-0.38633;R;E10;5;2025-12-04 09:28:51;;definitive
@@ -8050,6 +8050,9 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 30760001;75 chemin dechetterie;st julien de peyrolas;44.293968;4.567869;R;SP95;2;2024-07-09 13:53:58;;definitive
 30760001;75 chemin dechetterie;st julien de peyrolas;44.293968;4.567869;R;GPLc;4;2024-07-09 13:53:58;;definitive
 51370002;La Croix MaurencienneZone Industrielle de St-Brice;SAINT-BRICE-COURCELLES;49.281;4.004;R;SP95;2;2019-11-25 15:24:40;;definitive
+26270007;1287 RN 7 - LES BLACHES;Cliousclat;44.72;4.806;R;SP95;2;2022-09-13 21:59:32;;definitive
+26270007;1287 RN 7 - LES BLACHES;Cliousclat;44.72;4.806;R;GPLc;4;2022-09-13 21:59:32;;definitive
+26270007;1287 RN 7 - LES BLACHES;Cliousclat;44.72;4.806;R;Gazole;1;2026-12-25 23:48:07;;temporaire
 50690003;16 Le Bourg Neuf;COUVILLE;49.559;-1.667;R;SP95;2;2015-09-01 00:00:00;;
 50690003;16 Le Bourg Neuf;COUVILLE;49.559;-1.667;R;E85;3;2015-09-01 00:00:00;;
 50690003;16 Le Bourg Neuf;COUVILLE;49.559;-1.667;R;GPLc;4;2015-09-01 00:00:00;;
@@ -8079,8 +8082,6 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 26240004;16 AVENUE DU QUEBEC;SAINT-VALLIER;45.191;4.814;R;SP95;2;2023-05-25 18:22:51;;definitive
 73200008;ZI du Chiriac;Albertville;45.655;6.364;R;SP95;2;2024-02-19 08:50:19;;definitive
 44230003;2 Rue Pierre Mendès France;Saint-Sébastien-sur-Loire;47.192;-1.492;R;SP95;2;2025-04-08 11:04:57;;definitive
-26270007;1287 RN 7 - LES BLACHES;Cliousclat;44.72;4.806;R;SP95;2;2022-09-13 21:59:32;;definitive
-26270007;1287 RN 7 - LES BLACHES;Cliousclat;44.72;4.806;R;GPLc;4;2022-09-13 21:59:32;;definitive
 49400004;ZI EcoparcSaint Lambert des Levées;SAUMUR;47.277;-0.075;R;SP95;2;2019-06-07 16:23:44;;definitive
 38320006;ROCADE SUD;EYBENS;45.151835;5.739984000000001;R;SP95;2;2026-11-02 18:51:04;;temporaire
 38320006;ROCADE SUD;EYBENS;45.151835;5.739984000000001;R;GPLc;4;2026-12-24 18:19:52;;temporaire
@@ -20278,14 +20279,14 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 54360003;25 Avenue Pierre Semard;Blainville-sur-l'Eau;48.55595;6.39778;R;GPLc;4;2019-09-02 14:59:52;;definitive
 54360003;25 Avenue Pierre Semard;Blainville-sur-l'Eau;48.55595;6.39778;R;E10;5;2019-09-02 14:59:52;;definitive
 29600002;ZA La Boissière;MORLAIX;48.587;-3.813;R;SP95;2;2021-03-16 15:43:46;;definitive
-93240009;201-203 avenue de Stalingrad, 93240 Stains;Stains;48.959;2.398;R;SP95;2;2026-05-25 06:37:47;;definitive
-93240009;201-203 avenue de Stalingrad, 93240 Stains;Stains;48.959;2.398;R;E85;3;2026-05-25 06:37:47;;definitive
-93240009;201-203 avenue de Stalingrad, 93240 Stains;Stains;48.959;2.398;R;GPLc;4;2026-05-25 06:37:47;;definitive
 85300006;Route de Cholet;CHALLANS;46.848;-1.872;R;E85;3;2026-01-20 14:58:41;;definitive
 85300006;Route de Cholet;CHALLANS;46.848;-1.872;R;GPLc;4;2026-01-20 14:58:41;;definitive
 85300006;Route de Cholet;CHALLANS;46.848;-1.872;R;SP95;2;2026-10-26 14:40:26;;definitive
 47600006;Boulevard Maréchal Foch / 3 rue Durey;NERAC;44.144;0.332;R;SP95;2;2025-04-04 15:47:02;;definitive
 47600006;Boulevard Maréchal Foch / 3 rue Durey;NERAC;44.144;0.332;R;GPLc;4;2025-04-04 15:47:02;;definitive
+93240009;201-203 avenue de Stalingrad, 93240 Stains;Stains;48.959;2.398;R;SP95;2;2026-05-25 06:37:47;;definitive
+93240009;201-203 avenue de Stalingrad, 93240 Stains;Stains;48.959;2.398;R;E85;3;2026-05-25 06:37:47;;definitive
+93240009;201-203 avenue de Stalingrad, 93240 Stains;Stains;48.959;2.398;R;GPLc;4;2026-05-25 06:37:47;;definitive
 32500002;23,AV. DU GENERAL DE GAULLE;FLEURANCE;43.844;0.662;R;E85;3;2017-12-22 05:49:26;;definitive
 32500002;23,AV. DU GENERAL DE GAULLE;FLEURANCE;43.844;0.662;R;GPLc;4;2017-12-22 05:49:26;;definitive
 32500002;23,AV. DU GENERAL DE GAULLE;FLEURANCE;43.844;0.662;R;SP95;2;2022-10-07 08:12:29;;definitive
@@ -21193,11 +21194,11 @@ id_pdv;adresse;ville;latitude;longitude;pop;nom_carbu;id_carbu;debut;fin;type
 26170002;245 AVENUE DU GENERAL DE GAULLE;BUIS-LES-BARONNIES;44.271;5.267;R;E85;3;2023-03-28 08:11:49;;temporaire
 59300023;27 boulevard saly;valenciennes;50.353615999999995;3.5202190000000004;R;E10;5;2026-12-24 14:25:04;;temporaire
 59300023;27 boulevard saly;valenciennes;50.353615999999995;3.5202190000000004;R;SP98;6;2026-12-24 18:06:55;;temporaire
-84800001;82 CHEMIN DES ESPELUGUES;L'Isle-sur-la-Sorgue;43.925;5.063;R;GPLc;4;2018-06-13 09:16:01;;definitive
-84800001;82 CHEMIN DES ESPELUGUES;L'Isle-sur-la-Sorgue;43.925;5.063;R;SP95;2;2019-05-29 09:12:55;;definitive
 56150005;17 rue d'Auray;BAUD;47.87;-3.022;R;SP95;2;2022-03-15 07:55:36;;definitive
 56150005;17 rue d'Auray;BAUD;47.87;-3.022;R;E85;3;2022-03-15 07:55:36;;definitive
 56150005;17 rue d'Auray;BAUD;47.87;-3.022;R;GPLc;4;2022-03-15 07:55:36;;definitive
+84800001;82 CHEMIN DES ESPELUGUES;L'Isle-sur-la-Sorgue;43.925;5.063;R;GPLc;4;2018-06-13 09:16:01;;definitive
+84800001;82 CHEMIN DES ESPELUGUES;L'Isle-sur-la-Sorgue;43.925;5.063;R;SP95;2;2019-05-29 09:12:55;;definitive
 37170007;77 GRAND SUD AVENUE;Chambray-lès-Tours;47.342;0.704;R;E85;3;2024-04-20 13:36:51;;definitive
 37170007;77 GRAND SUD AVENUE;Chambray-lès-Tours;47.342;0.704;R;GPLc;4;2024-04-20 13:36:51;;definitive
 37170007;77 GRAND SUD AVENUE;Chambray-lès-Tours;47.342;0.704;R;SP95;2;2026-11-18 07:03:35;;definitive
